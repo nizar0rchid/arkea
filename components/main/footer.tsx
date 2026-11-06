@@ -64,6 +64,12 @@ export const Footer = () => {
               {SITE_STATE === 'home' ? (
                 <>
                   <Link
+                    href="#music"
+                    className="hover:text-primary text-foreground/80 text-sm transition"
+                  >
+                    Music
+                  </Link>
+                  <Link
                     href="#about"
                     className="hover:text-primary text-foreground/80 text-sm transition"
                   >
@@ -75,13 +81,7 @@ export const Footer = () => {
                   >
                     Game
                   </Link>
-{/*                   <Link
-                    href="#music"
-                    className="hover:text-primary text-foreground/80 text-sm transition"
-                  >
-                    Music
-                  </Link>
- */}                  <Link
+                  <Link
                     href="#merch"
                     className="hover:text-primary text-foreground/80 text-sm transition"
                   >

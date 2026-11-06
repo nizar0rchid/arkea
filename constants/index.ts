@@ -64,13 +64,13 @@ export const NAV_LINKS = [
     link: '/',
   },
   {
+    title: 'Music',
+    link: '#music',
+  },
+  {
     title: 'About',
     link: '#about',
   },
-/*   {
-    title: 'Music',
-    link: '#music',
-  }, */
   {
     title: 'Game',
     link: '/standalone-game',

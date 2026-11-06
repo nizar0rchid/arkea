@@ -2,10 +2,8 @@
 
 import { motion, useScroll, useTransform } from 'framer-motion'
 import Image from 'next/image'
-import Link from 'next/link'
 
 import { fadeInUp, staggerContainer } from '@/lib/motion'
-import { Magnetic } from '@/components/journey/magnetic'
 import { Embers } from '@/components/journey/embers'
 
 export const HeroContent = () => {
@@ -74,7 +72,7 @@ export const HeroContent = () => {
         variants={staggerContainer}
         initial="hidden"
         animate="visible"
-        className="relative z-10 flex w-full max-w-3xl flex-col items-center gap-4 space-y-2   text-center sm:gap-5"
+        className="relative z-10 flex w-full max-w-3xl flex-col items-center gap-4 space-y-2 text-center sm:gap-5"
       >
         <motion.div variants={fadeInUp(0.1)} className="relative w-full">
           <Image
@@ -89,12 +87,12 @@ export const HeroContent = () => {
 
         <motion.p
           variants={fadeInUp(0.2)}
-          className="font-display text-foreground/90 max-w-2xl text-2xl leading-snug tracking-[0.08em] sm:text-3xl md:text-4xl"
+          className="font-display text-foreground/90 max-w-2xl text-[clamp(1rem,6vw,2.25rem)] leading-snug tracking-[0.08em] whitespace-nowrap"
         >
           🜃🜂 BECOME THE COLONY 🜄🜁
         </motion.p>
 
-       {/*  <motion.div
+        {/*  <motion.div
           variants={fadeInUp(0.3)}
           className="flex w-full flex-col items-center gap-3 sm:w-auto sm:flex-row"
         >
@@ -116,22 +114,22 @@ export const HeroContent = () => {
           </Magnetic>
         </motion.div> */}
 
-         <motion.p
+        <motion.p
           variants={fadeInUp(0.4)}
           className="mt-1 flex items-center gap-2"
         >
           <span className="font-display text-foreground/80 text-xs tracking-[0.2em] uppercase sm:text-sm">
             Established 2024
           </span>
-        </motion.p> 
+        </motion.p>
       </motion.div>
 
       {/* Scroll cue — invites the user to begin the trial */}
       <motion.a
-        href="#about"
+        href="#music"
         style={{ opacity: cueOpacity }}
         className="absolute bottom-6 left-1/2 z-10 flex -translate-x-1/2 flex-col items-center gap-1"
-        aria-label="Scroll to explore"
+        aria-label="Scroll to music"
       >
         <span className="eyebrow text-dim text-[10px]">Enter</span>
         <svg

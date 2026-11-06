@@ -4,7 +4,6 @@ import { AboutContent } from '@/components/main/about-content'
 import { MusicContent } from '@/components/main/music-content'
 import { GameSection } from '@/components/main/game-section'
 import { MerchContent } from '@/components/main/merch-content'
-import { Newsletter } from '@/components/main/newsletter'
 import { Marquee } from '@/components/journey/marquee'
 import { ElementProgress } from '@/components/journey/element-progress'
 
@@ -23,15 +22,15 @@ export const HomePage = () => {
       <Hero />
       <Marquee />
       <div className="px-4 sm:px-6 md:px-10">
-        <GameSection />
+        <InfoSection id="music" index="" title="Music">
+          <MusicContent />
+        </InfoSection>
 
         <InfoSection id="about" index="" title="About">
           <AboutContent />
         </InfoSection>
 
-{/*         <InfoSection id="music" index="02" title="Music">
-          <MusicContent />
-        </InfoSection> */}
+        <GameSection />
 
         <InfoSection id="merch" index="" title="Merch">
           <MerchContent />
@@ -39,7 +38,6 @@ export const HomePage = () => {
       </div>
 
       <Marquee />
-
     </main>
   )
 }

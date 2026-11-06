@@ -1,8 +1,8 @@
 const PHRASES = [
-  'Trials Of The Elements — Out Now',
-  'Trials Of The Elements — Out Now',
-  'Trials Of The Elements — Out Now',
-  'Trials Of The Elements — Out Now',
+  'Earthbound — Out Now',
+  'Earthbound — Out Now',
+  'Earthbound — Out Now',
+  'Earthbound — Out Now',
 ]
 
 const MarqueeRow = ({ ariaHidden = false }: { ariaHidden?: boolean }) => (
