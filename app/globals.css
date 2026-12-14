@@ -1,12 +1,12 @@
-/* Supporting fonts: Inter (body text), Bebas Neue (display accents), JetBrains Mono (mono). Unbounded is loaded via next/font and stays the main font. */
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Bebas+Neue&family=JetBrains+Mono:wght@400;500;600&display=swap')
+/* Supporting fonts: Inter (body text), JetBrains Mono (mono). Bebas Neue and Unbounded are self-hosted via next/font. */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap')
   layer(base);
 
 @import 'tailwindcss';
 
 @theme {
     /* Fonts */
-    --font-display: 'Bebas Neue', 'Unbounded', sans-serif;
+    --font-display: 'Bebas Neue', 'Bebas Neue Fallback', 'Unbounded', sans-serif;
     --font-sans: 'Inter', 'Unbounded', sans-serif;
     --font-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', monospace;
     --font-unbounded: 'Unbounded', 'Inter', sans-serif;

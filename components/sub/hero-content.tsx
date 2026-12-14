@@ -87,7 +87,7 @@ export const HeroContent = () => {
 
         <motion.p
           variants={fadeInUp(0.2)}
-          className="font-display text-foreground/90 max-w-2xl text-[clamp(1rem,6vw,2.25rem)] leading-snug tracking-[0.08em] whitespace-nowrap"
+          className="font-display text-foreground/90 max-w-2xl text-[clamp(0.75rem,6vw,2.25rem)] leading-snug tracking-[0.08em] whitespace-nowrap"
         >
           🜃🜂 BECOME THE COLONY 🜄🜁
         </motion.p>
